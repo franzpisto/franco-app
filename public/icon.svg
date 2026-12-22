@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#16191d"/>
+  <!-- the month strip, as a mark: saved months rising in blue, one overspent in orange -->
+  <g stroke-linecap="round" stroke-width="44">
+    <line x1="150" y1="300" x2="150" y2="236" stroke="#3987e5" stroke-opacity=".55"/>
+    <line x1="230" y1="300" x2="230" y2="190" stroke="#3987e5" stroke-opacity=".75"/>
+    <line x1="310" y1="300" x2="310" y2="360" stroke="#eb6834"/>
+    <line x1="390" y1="300" x2="390" y2="132" stroke="#3987e5"/>
+  </g>
+  <line x1="112" y1="300" x2="428" y2="300" stroke="#f0f1ef" stroke-width="12" stroke-linecap="round"/>
+</svg>
