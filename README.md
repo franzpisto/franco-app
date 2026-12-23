@@ -2,6 +2,14 @@
 
 A personal finance web app: log income and expenses, see what is left to spend this month, and compare year by year. Installable on the phone, usable offline.
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.webp"><img src="docs/home.webp" alt="Home" width="32%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/yearly-dark.webp"><img src="docs/yearly.webp" alt="Yearly stats" width="32%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/wealth-dark.webp"><img src="docs/wealth.webp" alt="Wealth" width="32%"></picture>
+</p>
+
+<sub>Sample data.</sub>
+
 ## What it does
 
 - **Home**: what is left to spend this month, fixed costs, trips, what is due soon
